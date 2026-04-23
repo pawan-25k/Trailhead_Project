@@ -1,0 +1,23 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "User",
+                "referenceId": "UserRef1"
+            },
+            "ProfileId": "00eg8000001k9F1AAI",
+            "Username": "afdx-agent@testdrive.orga5870675-4eb3-46aa-b431-df0324552358",
+            "Alias": "AFDXagnt",
+            "CommunityNickname": "afdx@nick.name60d5261e-f26b-442e-b055-1a",
+            "Email": "noreply@example.com",
+            "FirstName": "AFDX TestDrive",
+            "LastName": "Agent",
+            "IsActive": true,
+            "ForecastEnabled": false,
+            "EmailEncodingKey": "UTF-8",
+            "LanguageLocaleKey": "en_US",
+            "LocaleSidKey": "en_US",
+            "TimeZoneSidKey": "America/Los_Angeles"
+        }
+    ]
+}
